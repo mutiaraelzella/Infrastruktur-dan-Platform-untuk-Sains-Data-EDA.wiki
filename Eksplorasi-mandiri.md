@@ -10,6 +10,22 @@ import seaborn as sns
 data = pd.read_csv('Airline Dataset.csv')
 data
 ```
+Output
+```python
+|  | Passenger ID | First Name | Last Name | Gender | Age | Nationality | Airport Name | Airport Country Code | Country Name | Airport Continent | Continents | Departure Date | Arrival Airport | Pilot Name | Flight Status |
+|-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|10856 | Edithe | Leggis | Female | 62 | Japan | Coldfoot Airport | US | United States | NAM | North America | 6/28/2022 | CXF | Edithe Leggis | On Time|
+|43872 | Elwood | Catt | Male | 62 | Nicaragua | Kugluktuk Airport | CA | Canada | NAM | North America | 12/26/2022 | YCO | Elwood Catt | On Time|
+|42633 | Darby | Felgate | Male | 67 | Russia | Grenoble-Isère Airport | FR | France | EU | Europe | 1/18/2022 | GNB | Darby Felgate | On Time|
+|78493 | Dominica | Pyle | Female | 71 | China | Ottawa / Gatineau Airport | CA | Canada | NAM | North America | 9/16/2022 | YND | Dominica Pyle | Delayed|
+|82072 | Bay | Pencost | Male | 21 | China | Gillespie Field | US | United States | NAM | North America | 2/25/2022 | SEE | Bay Pencost | On Time|
+|... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...|
+|58454 | Gareth | Mugford | Male | 85 | China | Hasvik Airport | NO | Norway | EU | Europe | 12/11/2022 | HAA | Gareth Mugford | Cancelled|
+|22028 | Kasey | Benedict | Female | 19 | Russia | Ampampamena Airport | MG | Madagascar | AF | Africa | 10/30/2022 | IVA | Kasey Benedict | Cancelled|
+|61732 | Darrin | Lucken | Male | 65 | Indonesia | Albacete-Los Llanos Airport | ES | Spain | EU | Europe | 9/10/2022 | ABC | Darrin Lucken | On Time|
+|19819 | Gayle | Lievesley | Female | 34 | China | Gagnoa Airport | CI | Côte d'Ivoire | AF | Africa | 10/26/2022 | GGN | Gayle Lievesley | Cancelled|
+|14485 | Wilhelmine | Touret | Female | 10 | Poland | Yoshkar-Ola Airport | RU | Russian Federation | EU | Europe | 4/16/2022 | JOK | Wilhelmine Touret | Delayed|
+```
 2. Basic Information About Dataset
 ```python
 data_atas = data.head(20)
@@ -170,17 +186,39 @@ filter_data
 Output
 ```python
 
-|  | Passenger ID | First Name | Last Name | Gender | Age | Nationality | Airport Name | Airport Country Code | Country Name | Airport Continent | Continents | Departure Date | Arrival Airport | Pilot Name | Flight Status
-|-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-|10856 | Edithe | Leggis | Female | 62 | Japan | Coldfoot Airport | US | United States | NAM | North America | 6/28/2022 | CXF | Edithe Leggis | On Time
-43872 | Elwood | Catt | Male | 62 | Nicaragua | Kugluktuk Airport | CA | Canada | NAM | North America | 12/26/2022 | YCO | Elwood Catt | On Time
-42633 | Darby | Felgate | Male | 67 | Russia | Grenoble-Isère Airport | FR | France | EU | Europe | 1/18/2022 | GNB | Darby Felgate | On Time
-78493 | Dominica | Pyle | Female | 71 | China | Ottawa / Gatineau Airport | CA | Canada | NAM | North America | 9/16/2022 | YND | Dominica Pyle | Delayed
-39630 | Lora | Durbann | Female | 55 | Brazil | Coronel Horácio de Mattos Airport | BR | Brazil | SAM | South America | 6/10/2022 | LEC | Lora Durbann | On Time
-11940 | Rand | Bram | Male | 73 | Ivory Coast | Duxford Aerodrome | GB | United Kingdom | EU | Europe | 10/30/2022 | QFO | Rand Bram | Cancelled
-90106 | Briant | De La Haye | Male | 71 | Russia | Ruben Cantu Airport | PA | Panama | NAM | North America | 2/6/2022 | SYP | Briant De La Haye | Delayed
-58109 | Catriona | Beaument | Female | 77 | Russia | Cudal Airport | AU | Australia | OC | Oceania | 3/24/2022 | CUG | Catriona Beaument | Delayed
-15461 | Jerrine | Peeters | Female | 87 | Philippines | Thompson Airport | CA | Canada | NAM | North America | 11/3/2022 | YTH | Jerrine Peeters | Cancelled
-97649 | Warner | Driutti | Male | 62 | China | Guilin Liangjiang International Airport | CN | China | AS | Asia | 9/5/2022 | KWL | Warner Driutti | Cancelled
+|  | Passenger ID | First Name | Last Name | Gender | Age | Nationality | Airport Name | Airport Country Code | Country Name | Airport Continent | Continents | Departure Date | Arrival Airport | Pilot Name | Flight Status |
+|-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|10856 | Edithe | Leggis | Female | 62 | Japan | Coldfoot Airport | US | United States | NAM | North America | 6/28/2022 | CXF | Edithe Leggis | On Time|
+|43872 | Elwood | Catt | Male | 62 | Nicaragua | Kugluktuk Airport | CA | Canada | NAM | North America | 12/26/2022 | YCO | Elwood Catt | On Time|
+|42633 | Darby | Felgate | Male | 67 | Russia | Grenoble-Isère Airport | FR | France | EU | Europe | 1/18/2022 | GNB | Darby Felgate | On Time|
+|78493 | Dominica | Pyle | Female | 71 | China | Ottawa / Gatineau Airport | CA | Canada | NAM | North America | 9/16/2022 | YND | Dominica Pyle | Delayed|
+|39630 | Lora | Durbann | Female | 55 | Brazil | Coronel Horácio de Mattos Airport | BR | Brazil | SAM | South America | 6/10/2022 | LEC | Lora Durbann | On Time|
+|11940 | Rand | Bram | Male | 73 | Ivory Coast | Duxford Aerodrome | GB | United Kingdom | EU | Europe | 10/30/2022 | QFO | Rand Bram | Cancelled|
+|90106 | Briant | De La Haye | Male | 71 | Russia | Ruben Cantu Airport | PA | Panama | NAM | North America | 2/6/2022 | SYP | Briant De La Haye | Delayed|
+58109 | Catriona | Beaument | Female | 77 | Russia | Cudal Airport | AU | Australia | OC | Oceania | 3/24/2022 | CUG | Catriona Beaument | Delayed|
+|15461 | Jerrine | Peeters | Female | 87 | Philippines | Thompson Airport | CA | Canada | NAM | North America | 11/3/2022 | YTH | Jerrine Peeters | Cancelled|
+|97649 | Warner | Driutti | Male | 62 | China | Guilin Liangjiang International Airport | CN | China | AS | Asia | 9/5/2022 | KWL | Warner Driutti | Cancelled|
 
 ```
+9.Create a Box Plot
+```python
+plt.figure(figsize=(10, 6))
+sns.boxplot(data=data_atas)
+plt.title('Box Plot untuk Dataset')
+plt.xticks(rotation=90)
+plt.show()
+```
+Output
+![image](https://github.com/user-attachments/assets/80bfea4f-516f-4efd-8b2a-e4a9fb01d5b0)
+
+10.Correlation
+```python
+numerical_data = data.select_dtypes(include=['number'])
+correlation_matrix = numerical_data.corr()
+sns.heatmap(correlation_matrix, annot=True,
+cmap="coolwarm")
+plt.title("Correlation Matrix")
+plt.show()
+```
+Output
+![image](https://github.com/user-attachments/assets/5ec83dc8-5e03-4cb2-8fbd-c8a9c421d5c8)
