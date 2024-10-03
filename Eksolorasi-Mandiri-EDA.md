@@ -1,4 +1,4 @@
-Welcome to the Infrastruktur-dan-Platform-untuk-Sains-Data-EDA wiki!
+Welcome to the Infrastruktur dan Platform untuk Sains Data EDA!
 
 ```python
 import pandas as pd
